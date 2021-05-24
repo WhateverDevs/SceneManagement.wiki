@@ -58,7 +58,7 @@ After creating the manifests, you can modify them on their own scriptable or all
 
 - Manifest version is the version of the group you can manually setup. You will use this to keep track of the changes on the asset group.
 - The manifest full version is the actual real version of the manifest. The suffix will be added when building the bundles but you can also click the button to update it manually.
-- The minimum app version is the version of the app the manifest requires to run. You can have a higher up version, but the system will complain if you have a lower one.
+- The minimum app version is the version of the app the manifest requires to run. You can have a higher app version, but the system will complain if you have a lower one.
 - The minimum manifest version is the version of the manifest the app needs. Again, the app will be able to work with a higher version of the group, but not a lower one.
 
 # Building bundles
