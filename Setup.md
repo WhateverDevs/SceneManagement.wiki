@@ -32,6 +32,6 @@ The other one you need to setup is the Addressable Manager, which is the one tha
 
 ![](img/AddresableManagerSetup.png)
 
-After this, you are setup and ready to [work with addressables](./Working-with-Addressables.md).
+After this, you are setup and ready to [work with addressables](https://github.com/WhateverDevs/SceneManagement/wiki/Working-with-Addressables).
 
 # Scene Management
