@@ -34,4 +34,22 @@ The other one you need to setup is the Addressable Manager, which is the one tha
 
 After this, you are setup and ready to [work with addressables](https://github.com/WhateverDevs/SceneManagement/wiki/Working-with-Addressables).
 
+## Build hooks
+
+There are a couple of build hooks that can be relevant to use when working with Addressables. If you are not using build hooks, you can create the library With WhateverDevs/Build/Create Processor Hooks Library.
+
+![](img/AddressableHooks1.png)
+
+Now let's two hooks on the folder Data/BuildHooks. One is the WarnAboutBuildBundlesBeforeBuild, which you will find in Create/WhateverDevs/SceneManagement/Build Hooks.
+
+The other one comes with the core, it's a hook to copy a folder to the build folder, we can use it to copy the Bundles folder we setup. You can find it on Create/WhateverDevs/BuildHooks/CopyFolder.
+
+![](img/AddressableHooks2.png)
+
+The Copy Folder hooks needs you to select the folder you will want to be copied. In our case, we select the folder Bundles.
+
+Finally, you need to add the warning hook to pre build and the copy folder to post build.
+
+![](img/AddressableHooks3.png)
+
 # Scene Management
