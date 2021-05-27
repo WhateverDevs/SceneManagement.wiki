@@ -54,6 +54,10 @@ Finally, you need to add the warning hook to pre build and the copy folder to po
 
 # Scene Management
 
-You need two scriptables to be able to work with scenes. The first one is the SceneManager, which you can create from Create/WhateverDevs/SceneManagement/SceneManager. The other one is its installer, which you can find on Create/WhateverDevs/DI/Scene Manager. The Installer needs a reference to the SceneManager and of course has to be added to the project context.
+You need two scriptables to be able to work with scenes. The first one is the SceneManager, which you can create from WhateverDevs/SceneManagement/Create Scene Manager. This will create the Scene Manager at a specific location on Data/SceneManagement/SceneManager.asset. While you can rename it or move it, we recommend leaving it there since some classes will autoget the reference and you would have to assign it manually otherwise.
 
-After creating this two scriptables, you are ready to work with scenes.
+![](img/CreateSceneManager.png)
+
+The other one is its installer, which you can find on Create/WhateverDevs/DI/Scene Manager. The Installer needs a reference to the SceneManager and of course has to be added to the project context.
+
+After creating this two scriptables, [you are ready to work with scenes](https://github.com/WhateverDevs/SceneManagement/wiki/Working-With-Scenes).
