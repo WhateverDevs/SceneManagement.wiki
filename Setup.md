@@ -53,3 +53,7 @@ Finally, you need to add the warning hook to pre build and the copy folder to po
 ![](img/AddressableHooks3.png)
 
 # Scene Management
+
+You need two scriptables to be able to work with scenes. The first one is the SceneManager, which you can create from Create/WhateverDevs/SceneManagement/SceneManager. The other one is its installer, which you can find on Create/WhateverDevs/DI/Scene Manager. The Installer needs a reference to the SceneManager and of course has to be added to the project context.
+
+After creating this two scriptables, you are ready to work with scenes.
